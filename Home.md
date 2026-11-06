@@ -4,7 +4,7 @@ Bem-vindo à documentação do Backend do sistema de Gestão de Consultas.
 
 Este repositório contém a API REST responsável por processar as regras de negócio, gerenciar os dados em banco e garantir a segurança nas operações de agendamento de consultas médicas.
 
-## 🛠 Arquitetura e Tecnologias
+##  Arquitetura e Tecnologias
 A API foi estruturada de forma escalável, utilizando as seguintes tecnologias:
 * **Plataforma:** Node.js (v18)
 * **Linguagem:** TypeScript
