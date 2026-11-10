@@ -29,9 +29,8 @@ O filtro (`Notificacao.filtroPara`) é:
 - o perfil do usuário precisa estar em `publico`;
 - paciente: `paciente` vazio **ou** igual a ele;
 - profissional: `profissional` vazio **ou** igual a ele;
-- recepcionista e administrador: só o filtro do perfil.
-
-Atenção: um aviso com `publico: ["recepcionista"]` **não** aparece para o administrador. Para os dois verem, o `publico` precisa ter os dois perfis.
+- recepcionista: só o filtro do perfil;
+- administrador: vê os avisos do próprio perfil **e** os da recepção (desde a v1.14.0), porque tem os mesmos poderes sobre a agenda.
 
 `GET /api/notificacoes` traz no máximo as **50** mais recentes. `?naoLidas=true` traz só as não lidas.
 
@@ -55,6 +54,8 @@ Atenção: um aviso com `publico: ["recepcionista"]` **não** aparece para o adm
 | Consulta confirmada | paciente, recepção, médico | Paciente confirmou | |
 | Consulta remarcada | recepção, médico, paciente | Remarcação | |
 | Horário liberado | recepção, administração | Cancelamento | |
+| Consulta cancelada | paciente | Cancelamento feito pela clínica (recepção ou administração) | `remarcar` |
+| Pagamento não concluído | paciente | Pix ou boleto venceu sem pagamento | `pagamento` |
 | Sentimos sua falta | paciente | "Não compareceu" | `remarcar` |
 | Consultas encerradas | recepção | Encerramento automático | |
 | Sua consulta é hoje / Sua consulta está chegando | paciente | Aviso do dia | |

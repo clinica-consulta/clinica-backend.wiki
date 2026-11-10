@@ -29,7 +29,7 @@ Com a API, a clínica consegue:
 
 ## Tecnologias
 
-Tudo o que está abaixo vem do `package.json` da versão atual (**1.13.0**).
+Tudo o que está abaixo vem do `package.json` da versão atual (**1.14.0**).
 
 | Item | Tecnologia |
 |---|---|

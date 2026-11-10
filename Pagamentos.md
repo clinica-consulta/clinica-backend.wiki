@@ -106,6 +106,8 @@ Notificações do pagamento confirmado: "Pagamento recebido" (recepção e admin
 
 Pix e boleto são **assíncronos**: a sessão fica `complete` com `payment_status: "unpaid"` até o dinheiro cair. Quem confirma é o evento `checkout.session.async_payment_succeeded`. Por isso o webhook é obrigatório para Pix e boleto.
 
+Se o Pix ou o boleto **vence sem pagamento** (`checkout.session.async_payment_failed`, ou a intenção de pagamento volta a `requires_payment_method`/`canceled`), a API limpa a sessão guardada, marca a situação como "não concluído", registra no histórico e avisa o paciente no portal ("Pagamento não concluído", uma vez por sessão). A cobrança continua **Pendente** e o próximo `POST /pagamento/checkout` abre uma sessão nova (desde a v1.14.0).
+
 ### Saber se o Stripe está ativo
 
 `GET /api/pagamentos/config` (público) responde `{ "gateway": "Stripe", "teste": true }` ou `{ "gateway": null, "teste": false }`. `teste` é `true` quando a chave secreta começa com `sk_test_` ou `rk_test_`.

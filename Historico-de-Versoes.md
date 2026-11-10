@@ -2,10 +2,11 @@
 
 O projeto usa **versionamento semântico** (`MAIOR.MENOR.CORREÇÃO`) e **Git Flow**: cada versão sai de uma branch `release/X.Y.Z`, entra na `main` com a tag `vX.Y.Z` e é publicada em [Releases](https://github.com/clinica-consulta/clinica-backend/releases).
 
-Versão atual: **1.13.0**.
+Versão atual: **1.14.0**.
 
 | Versão | Data da tag | O que trouxe |
 |---|---|---|
+| [1.14.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.14.0) | 09/11/2026 | Novo pagamento após Pix ou boleto não pago, aviso de cancelamento no portal do paciente e avisos da recepção visíveis ao administrador |
 | [1.13.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.13.0) | 09/11/2026 | Lista de espera **por horário** (até 5, com alternativa e oferta reservada por 2 h), aviso do dia com antecedência configurável, e-mails com a logo da clínica e exclusão completa de médico e paciente (inclusive consultas pagas) |
 | [1.12.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.12.0) | 06/11/2026 | Exclusão de paciente pela API (cadastro, login, consultas e notificações) |
 | [1.11.1](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.11.1) | 06/11/2026 | Horários ocupados por qualquer paciente ficam visíveis para todos os perfis (`GET /consultas/ocupados`) |
