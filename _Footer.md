@@ -1,0 +1,1 @@
+Projeto Integrador SENAI · [Site](https://gestao-consultas.vercel.app) · [API](https://clinica-senai-api.onrender.com) · [Repositório da API](https://github.com/clinica-consulta/clinica-backend) · [Interface web](https://github.com/clinica-consulta/clinica-frontend) · [Quadro do projeto](https://github.com/orgs/clinica-consulta/projects/3)
